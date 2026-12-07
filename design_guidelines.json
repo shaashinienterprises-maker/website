@@ -1,0 +1,295 @@
+{
+  "project_name": "Shaashini Enterprises",
+  "brand_tagline": "Stationery | Gifts | Toys | More for a Brighter Tomorrow",
+  "brand_subtagline": "Small Needs Big Happiness",
+  "currency": "INR (₹)",
+  "context_type": "E-COMMERCE (Hybrid Fullstack)",
+  "theme_strategy": "Light and ultra-vibrant playful theme with crisp modern cards, pill badges, fluid parallax carousels, and delightful bouncy micro-interactions. Warm cream/white base with energetic electric poppy pink, mango yellow, and royal teal accents inspired by Indian stationery and snack marts.",
+  "typography": {
+    "headline_font": "Plus Jakarta Sans Variable",
+    "body_font": "DM Sans Variable",
+    "accent_font": "Outfit Variable",
+    "import_statement": "@import \"@fontsource-variable/plus-jakarta-sans\";\n@import \"@fontsource-variable/dm-sans\";\n@import \"@fontsource-variable/outfit\";",
+    "scale_px": {
+      "display": 56,
+      "h1": 44,
+      "h2": 32,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "rules": {
+      "h1": "font-extrabold tracking-tight leading-tight font-heading text-3xl sm:text-4xl lg:text-5xl",
+      "h2": "font-bold tracking-tight leading-snug font-heading text-2xl sm:text-3xl",
+      "h3": "font-semibold tracking-normal font-heading text-lg sm:text-xl",
+      "body": "font-normal leading-relaxed font-sans text-base",
+      "caption": "font-medium text-xs sm:text-sm tracking-wide text-slate-500"
+    }
+  },
+  "colors": {
+    "primary_brand": "#E11D48",
+    "secondary_brand": "#F59E0B",
+    "accent_brand": "#0D9488",
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#FFFDF9",
+        "on_bg": "#1E293B",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "link": "#E11D48",
+          "error": "#DC2626",
+          "success": "#16A34A",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "border": "#F1F5F9",
+          "badge_bg": "#FFE4E6",
+          "badge_text": "#BE123C"
+        }
+      },
+      {
+        "name": "card_stationery",
+        "kind": "solid",
+        "bg": "#EFF6FF",
+        "on_bg": "#1E3A8A",
+        "on_bg_muted": "#3B82F6"
+      },
+      {
+        "name": "card_snacks",
+        "kind": "solid",
+        "bg": "#FEF3C7",
+        "on_bg": "#78350F",
+        "on_bg_muted": "#B45309"
+      },
+      {
+        "name": "card_toys",
+        "kind": "solid",
+        "bg": "#FCE7F3",
+        "on_bg": "#831843",
+        "on_bg_muted": "#BE185D"
+      },
+      {
+        "name": "banner_hero",
+        "kind": "solid",
+        "bg": "#FFF1F2",
+        "on_bg": "#881337",
+        "on_bg_muted": "#9F1239"
+      },
+      {
+        "name": "nav_header",
+        "kind": "glass",
+        "contrast_against": "#FFFFFF",
+        "guarantee": "backdrop-blur-xl bg-white/90 border-b border-rose-100 shadow-sm",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "trust_strip",
+        "kind": "solid",
+        "bg": "#042F2E",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CCFBF1"
+      },
+      {
+        "name": "footer",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#94A3B8"
+      }
+    ],
+    "accent": "#E11D48",
+    "on_accent": "#FFFFFF"
+  },
+  "entry_surfaces": {
+    "/": "vibrant playful hero carousel with parallax floaters left + quick order search + category grid below",
+    "/login": "split branded auth — festive stationery & snacks illustration banner left, email/pass + Google mock form right",
+    "/signup": "split branded auth — festive gift & toys visual banner left, registration form right"
+  },
+  "layouts_and_grids": {
+    "header_nav": {
+      "desktop": "Top announcement ribbon ('🎉 Free Delivery on orders above ₹499 | WhatsApp Orders: +91 98765 43210') + Glassmorphic sticky header with Logo ('Shaashini Enterprises' in rose-600 font-extrabold with sparkles icon), Search bar with category selector, Quick links (Home, Stationery, Toys, Snacks & Beverages, Combos, Offers, Track Order), Wishlist, Cart Drawer Trigger with item counter, User Auth profile menu & Admin toggle",
+      "mobile": "Sticky top brand header with search trigger and cart + Fixed Bottom Nav Bar (Home, Categories, Snacks, Cart, Orders/Account)"
+    },
+    "hero_section": {
+      "type": "Parallax Animated Carousel with 3 slides: (1) All Your School & Stationery Needs in One Place! (2) Craving Crunchy Snacks? Lays, Chips & Chocolates Hub (3) Magical Toys & Gift Hampers for Kids",
+      "features": "Smooth auto-play, pause on hover, floating decorative SVG stickers (pencils, chips, teddy bear, stars), dynamic CTA buttons with shine hover"
+    },
+    "category_icons_row": {
+      "type": "Horizontal scroll / 8-column responsive grid with colorful circular badges",
+      "items": [
+        {"name": "Pens & Pencils", "icon": "PenTool", "bg": "bg-blue-100 text-blue-700", "id": "pens-pencils"},
+        {"name": "Notebooks & Diaries", "icon": "BookOpen", "bg": "bg-emerald-100 text-emerald-700", "id": "notebooks"},
+        {"name": "School Supplies", "icon": "Backpack", "bg": "bg-indigo-100 text-indigo-700", "id": "school-supplies"},
+        {"name": "Craft & Art", "icon": "Palette", "bg": "bg-purple-100 text-purple-700", "id": "craft-items"},
+        {"name": "Toys & Games", "icon": "Gamepad2", "bg": "bg-pink-100 text-pink-700", "id": "toys-gifts"},
+        {"name": "Chips & Crisps", "icon": "Utensils", "bg": "bg-amber-100 text-amber-700", "id": "snacks"},
+        {"name": "Chocolates & Candies", "icon": "Gift", "bg": "bg-orange-100 text-orange-700", "id": "chocolates"},
+        {"name": "Offers & Combos", "icon": "Sparkles", "bg": "bg-rose-100 text-rose-700", "id": "offers"}
+      ]
+    },
+    "trust_strip": {
+      "items": [
+        {"title": "Fast Delivery", "desc": "Same day dispatch across city", "icon": "Truck"},
+        {"title": "Safe & Secure", "desc": "Cash on Delivery & UPI mock", "icon": "ShieldCheck"},
+        {"title": "24/7 Support", "desc": "Instant help & assistance", "icon": "Headphones"},
+        {"title": "Order on WhatsApp", "desc": "Send list on WhatsApp", "icon": "MessageCircle"}
+      ]
+    },
+    "product_grid_strategy": {
+      "card_style": "High-contrast white card with soft colored hover glow, discount percentage pill badge, fast Add-to-Cart pink button (with quantity stepper inside card when item is in cart), wishlist toggle heart icon, star rating badge, and Indian Rupee ₹ pricing with crossed-out MRP.",
+      "sections_on_home": [
+        "🔥 Best Sellers & Trending",
+        "📚 Stationery & School Essentials",
+        "🧸 Fun Toys, Games & Gifts",
+        "🍿 Munchies & Snacks Corner (Lays, Kurkure, Cadbury, Biscuits)",
+        "🎁 Combo Packs & Back-to-School Bundles"
+      ]
+    },
+    "product_listing_page": {
+      "filters": "Sidebar on desktop / Drawer sheet on mobile with Category selector (Stationery, Toys, Snacks, Chocolates, Combos), Price Range Slider (₹10 to ₹2,000), In-stock only toggle, Ratings (4★+), Brands (Classmate, Doms, Lays, Cadbury, HotWheels, Funskool), and Sort Dropdown (Popularity, Price: Low to High, Price: High to Low, Newest, Discount)."
+    },
+    "order_tracking_page": {
+      "timeline_steps": [
+        {"status": "Placed", "desc": "Order confirmed & received"},
+        {"status": "Packed", "desc": "Items inspected & packed with care"},
+        {"status": "Shipped", "desc": "Handed over to delivery executive"},
+        {"status": "Out for Delivery", "desc": "Arriving today at your address"},
+        {"status": "Delivered", "desc": "Delivered with happiness"}
+      ],
+      "interactive_features": "Live search by Order ID (e.g., #SHA-8921), delivery address card, invoice download simulator, contact delivery partner trigger, real-time status update simulator for testing."
+    }
+  },
+  "motion_and_animations": {
+    "engine": "motion/react",
+    "parallax_effects": [
+      "Hero floating sticker badges reacting to mouse move with subtle depth translate [x: -15 to 15, y: -15 to 15]",
+      "Scroll triggered staggered entrance for product cards (y: 20 -> 0, opacity: 0 -> 1)",
+      "Floating snack & stationery bubbles in section dividers with gentle continuous sinusoidal float"
+    ],
+    "micro_interactions": [
+      "Bouncy hover on category circles (scale 1.08, rotate -2deg)",
+      "Cart counter pop animation on item addition (scale [1, 1.3, 1])",
+      "Add to Cart button turns into instant - / + quantity selector with spring animation",
+      "Toast notification with sonner customized with bright pink badge and product thumbnail"
+    ]
+  },
+  "image_urls": {
+    "hero_banners": [
+      {
+        "url": "https://images.unsplash.com/photo-1654931800100-2ecf6eee7c64?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxzdGF0aW9uZXJ5JTIwc2Nob29sJTIwc3VwcGxpZXN8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Hero Banner 1 - Stationery",
+        "description": "Stationery including calculator, scissors, stapler, and notepad on green surface"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwxfHx0b3lzJTIwa2lkcyUyMHBsYXlpbmd8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Hero Banner 2 - Toys",
+        "description": "Multicolored learning toys, blocks, and toy train flatlay"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1613919113640-25732ec5e61f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwxfHxwb3RhdG8lMjBjaGlwcyUyMGNob2NvbGF0ZSUyMHNuYWNrc3xlbnwwfHx8fDE3OTQyMDYxODF8MA&ixlib=rb-4.1.0&q=85",
+        "category": "Hero Banner 3 - Snacks",
+        "description": "Crispy golden potato chips snack assortment"
+      }
+    ],
+    "stationery_products": [
+      {
+        "url": "https://images.unsplash.com/photo-1629652487043-fb2825838f8c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHxzdGF0aW9uZXJ5JTIwc2Nob29sJTIwc3VwcGxpZXN8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Stationery",
+        "title": "DOMS Deluxe 24-Shade Color Pencils Set",
+        "price": 149,
+        "mrp": 199
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1615988938302-bd2a5a7023bc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHw0fHxzdGF0aW9uZXJ5JTIwc2Nob29sJTIwc3VwcGxpZXN8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Stationery",
+        "title": "Classmate Mathematical Geometry & Craft Tool Box",
+        "price": 185,
+        "mrp": 230
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1631173716529-fd1696a807b0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxzdGF0aW9uZXJ5JTIwc2Nob29sJTIwc3VwcGxpZXN8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Stationery",
+        "title": "A4 Spiral Hardbound Ruled Project Notebook (Pack of 3)",
+        "price": 270,
+        "mrp": 340
+      }
+    ],
+    "toy_products": [
+      {
+        "url": "https://images.unsplash.com/photo-1532330393533-443990a51d10?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwzfHx0b3lzJTIwa2lkcyUyMHBsYXlpbmd8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Toys",
+        "title": "Speedster Die-Cast Mini Monster Cars (Set of 2)",
+        "price": 299,
+        "mrp": 399
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1484820540004-14229fe36ca4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHwyfHx0b3lzJTIwa2lkcyUyMHBsYXlpbmd8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Toys",
+        "title": "Kids Learning Animal Nesting & Stacking Block Tower",
+        "price": 349,
+        "mrp": 499
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599376672737-bd66af54c8f5?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDB8MHwxfHNlYXJjaHw0fHx0b3lzJTIwa2lkcyUyMHBsYXlpbmd8ZW58MHx8fHwxNzk0MjA2MTgxfDA&ixlib=rb-4.1.0&q=85",
+        "category": "Toys",
+        "title": "Heavy Duty Construction Truck & Sand Play Vehicle",
+        "price": 420,
+        "mrp": 550
+      }
+    ],
+    "snack_products": [
+      {
+        "url": "https://images.unsplash.com/photo-1599493356626-9fdbdabfd9bd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxwb3RhdG8lMjBjaGlwcyUyMGNob2NvbGF0ZSUyMHNuYWNrc3xlbnwwfHx8fDE3OTQyMDYxODF8MA&ixlib=rb-4.1.0&q=85",
+        "category": "Snacks",
+        "title": "Lay's Classic Salted Potato Wafers (Family Pack - 115g)",
+        "price": 50,
+        "mrp": 55
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1604565011092-c0fa4416f80f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxwb3RhdG8lMjBjaGlwcyUyMGNob2NvbGF0ZSUyMHNuYWNrc3xlbnwwfHx8fDE3OTQyMDYxODF8MA&ixlib=rb-4.1.0&q=85",
+        "category": "Snacks",
+        "title": "Choco Delight Butter Crunchy Cookies (Pack of 2)",
+        "price": 80,
+        "mrp": 90
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1599490659101-963323d1da50?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwzfHxwb3RhdG8lMjBjaGlwcyUyMGNob2NvbGF0ZSUyMHNuYWNrc3xlbnwwfHx8fDE3OTQyMDYxODF8MA&ixlib=rb-4.1.0&q=85",
+        "category": "Snacks",
+        "title": "Cadbury Silk Chocolate Bites & Heart Crispies Duo",
+        "price": 120,
+        "mrp": 140
+      }
+    ]
+  },
+  "instructions_to_main_agent": {
+    "general": "Build a responsive, vibrant, modern e-commerce application named Shaashini Enterprises with dedicated sections for Stationery, Toys, and Snacks (Lays, chips, chocolates, biscuits). Ensure the currency is formatted as ₹ (INR).",
+    "pages_to_build": [
+      {"path": "/", "name": "HomePage", "file": "frontend/src/pages/Home.tsx", "desc": "Hero carousel with parallax elements, Category row, Trust strip, Best sellers, Separate dedicated Stationery, Toys, and Snacks grid showcase, Promo banners, Customer reviews and Newsletter footer."},
+      {"path": "/products", "name": "ProductsPage", "file": "frontend/src/pages/Products.tsx", "desc": "Product catalog with instant search, category tabs (All, Stationery, Toys, Snacks, Chocolates, Combos), subcategory filters, price slider (₹10 - ₹2000), rating filter, sort options, grid/list view toggle, and empty state."},
+      {"path": "/products/:id", "name": "ProductDetailPage", "file": "frontend/src/pages/ProductDetail.tsx", "desc": "Image preview gallery with zoom feel, badge tags (Bestseller, 20% OFF), pricing with savings calculation, quantity selector, pincode delivery checker simulator, key features, customer reviews, and related products carousel."},
+      {"path": "/cart", "name": "CartPage", "file": "frontend/src/pages/Cart.tsx", "desc": "Interactive cart items list with item quantity controls, item removal with animation, order summary with delivery fee calculation (Free above ₹499), and proceed to checkout."},
+      {"path": "/checkout", "name": "CheckoutPage", "file": "frontend/src/pages/Checkout.tsx", "desc": "Delivery address form (Name, Phone, Street, Pincode, City, State), payment options (Cash on Delivery [COD] default and UPI on Delivery), order summary, and secure Place Order action."},
+      {"path": "/orders", "name": "MyOrdersPage", "file": "frontend/src/pages/MyOrders.tsx", "desc": "All of the signed-in user's orders saved under their Firestore profile, with status badges, re-order functionality, and cancellation for eligible orders."},
+      {"path": "/login", "name": "LoginPage", "file": "frontend/src/pages/Login.tsx", "desc": "Branded split screen login with email/password, quick guest checkout option, and Google login mock."},
+      {"path": "/signup", "name": "SignupPage", "file": "frontend/src/pages/Signup.tsx", "desc": "Branded user registration with phone number and name."},
+      {"path": "/admin", "name": "AdminPage", "file": "frontend/src/pages/Admin.tsx", "desc": "Admin control center to add new products, edit price/stock, toggle categories (Stationery/Toys/Snacks), and update customer order delivery stages."}
+    ],
+    "backend_and_seed": {
+      "seed_items_count": "At least 18 pre-seeded items across Stationery (pens, notebooks, geometry boxes, craft items), Toys (cars, stacking blocks, board games, plush toys), and Snacks (Lays chips, Kurkure, Cadbury Silk, Choco cookies, Biscuits, Frooti).",
+      "fastapi_routes": "FastAPI endpoints under /api for: GET /api/products, GET /api/products/{id}, POST /api/products (admin), GET /api/orders, POST /api/orders (create order with COD), GET /api/orders/{id}, PATCH /api/orders/{id}/status (admin tracking status update)."
+    },
+    "accessibility_and_testids": {
+      "requirement": "All buttons, input fields, filter checkboxes, cart toggles, and status badges must have clear data-testid attributes (e.g., data-testid='hero-shop-now-btn', data-testid='add-to-cart-btn-1', data-testid='cart-drawer-trigger', data-testid='checkout-place-order-btn', data-testid='order-status-badge')."
+    }
+  }
+}

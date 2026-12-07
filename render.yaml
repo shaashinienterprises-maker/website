@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: shaashini-storefront
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_FIREBASE_API_KEY
+        sync: false
+      - key: VITE_FIREBASE_AUTH_DOMAIN
+        value: business-c9b10.firebaseapp.com
+      - key: VITE_FIREBASE_PROJECT_ID
+        value: business-c9b10
+      - key: VITE_FIREBASE_STORAGE_BUCKET
+        value: business-c9b10.firebasestorage.app
+      - key: VITE_FIREBASE_MESSAGING_SENDER_ID
+        value: "803794873209"
+      - key: VITE_FIREBASE_APP_ID
+        value: 1:803794873209:web:94f8d145c49fb5263e9da8
+      - key: VITE_STORE_UPI_ID
+        value: senthilselvam083@okhdfcbank
+      - key: VITE_STATIC_CATALOG
+        value: "true"
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
